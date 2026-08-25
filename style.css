@@ -1,0 +1,51 @@
+body{
+    background-color: rgb(242, 236, 236);
+    margin: 0px;
+}
+
+header{
+    background-color: rgb(121, 121, 167);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav{
+    background-color: rgb(90, 116, 116);
+    padding: 20px;
+    text-align: center;
+    color: white;
+    width: 100%;   
+    border-bottom: 2px solid black; 
+    display: block;         
+    
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 10px;
+    background-color: rgb(131, 171, 219);
+    padding: 10px;
+
+}
+
+
+section{
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 3px rgb(39, 37, 37);
+}
+
+main {
+  display: block;         /* default vertical layout */
+}
+
+footer{
+    background-color: rgb(121, 121, 167);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
